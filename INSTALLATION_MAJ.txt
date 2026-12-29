@@ -1,0 +1,8 @@
+AZIMUT DX - mise a jour radioamateur
+
+1. Decompresser le ZIP.
+2. Sur GitHub, remplacer index.html et sw.js dans la branche main.
+3. Ne pas remplacer les icones ni le manifeste.
+4. Attendre GitHub Pages, puis recharger la page sur Android.
+
+Le nouveau service worker renouvelle le cache de la page. Une notification de mise a jour n est pas garantie : elle depend du code de l application et du navigateur.
