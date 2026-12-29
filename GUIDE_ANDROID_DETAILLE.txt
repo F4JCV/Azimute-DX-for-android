@@ -1,0 +1,84 @@
+AZIMUT DX V7 - GUIDE DETAILLE ANDROID
+=====================================
+F4JCV - Version radioamateur uniquement
+
+AVANT DE COMMENCER
+-----------------
+Ce pack contient index.html et sw.js. Il ne contient pas de module radiosonde.
+Gardez une copie de votre version actuelle avant toute publication.
+Ne partagez jamais votre cle HamQTH.
+
+1. PUBLIER LA VERSION V7 DEPUIS UN ORDINATEUR
+---------------------------------------------
+1) Decompressez AZIMUT_DX_Mise_A_Jour_Radio_V7_Avec_Guide_Android.zip.
+2) Ouvrez https://github.com/F4JCV/Azimute-DX-for-android
+3) Dans l'onglet Code, selectionnez la branche main.
+4) Cliquez sur Add file, puis Upload files.
+5) Glissez UNIQUEMENT index.html et sw.js depuis ce pack.
+6) Verifiez que les noms sont exactement index.html et sw.js.
+7) Cliquez sur Commit changes et confirmez.
+8) Attendez que le deploiement GitHub Pages soit termine.
+9) Ouvrez https://f4jcv.github.io/Azimute-DX-for-android/
+10) Verifiez le bouton unique de recherche/calcul, les trois cubes centres,
+    la recherche par code postal et la boussole graduee.
+
+IMPORTANT : ne renommez pas index.html et ne supprimez pas les icones,
+manifest.webmanifest ou les autres fichiers de l'application.
+
+2. METTRE A JOUR SUR UN TELEPHONE ANDROID DEJA EQUIPE
+-----------------------------------------------------
+1) Connectez le telephone a Internet.
+2) Fermez l'application AZIMUT DX et ses autres onglets eventuels.
+3) Ouvrez Chrome et rendez-vous a l'adresse GitHub Pages indiquee plus haut.
+4) Actualisez la page et verifiez l'apparition de la nouvelle interface.
+5) Si AZIMUT DX affiche un message de mise a jour, suivez ses indications.
+6) Fermez puis rouvrez l'icone AZIMUT DX depuis l'ecran d'accueil.
+7) Si l'ancienne version reste visible, revenez dans Chrome, actualisez
+   la page en ligne, fermez toutes les fenetres AZIMUT DX et reessayez.
+
+La mise a jour d'une application Web depend du navigateur et du service
+worker. Un message de mise a jour n'est pas garanti a chaque publication.
+Ne videz pas les donnees du site : cela pourrait effacer les reglages
+locaux et la configuration HamQTH.
+
+3. PREMIERE INSTALLATION SUR ANDROID
+-----------------------------------
+1) Ouvrez Chrome sur le telephone.
+2) Visitez https://f4jcv.github.io/Azimute-DX-for-android/
+3) Touchez le menu Chrome (trois points).
+4) Choisissez Ajouter a l'ecran d'accueil ou Installer l'application
+   (le libelle peut varier selon la version de Chrome).
+5) Suivez les indications affichees.
+6) Ouvrez AZIMUT DX depuis son icone sur l'ecran d'accueil.
+
+4. PREMIER TEST APRES MISE A JOUR
+--------------------------------
+- Controlez Ma station, votre indicatif et le locator JN16PU.
+- Verifiez que les deux cases du correspondant sont vides au demarrage.
+- Entrez un locator correspondant valide et lancez le bouton unique :
+  controlez distance, azimut, cap retour et boussole.
+- Essayez ensuite un indicatif, sans locator correspondant renseigne,
+  pour tester la recherche HamQTH/Callook.
+- Testez la recherche geographique avec un code postal francais.
+- Si vous utilisez Mon locator GPS, autorisez la localisation lorsque
+  Chrome le demande et verifiez le resultat.
+
+5. SI LA NOUVELLE VERSION N'APPARAIT PAS
+---------------------------------------
+A) Verifiez d'abord que la page GitHub Pages affiche V7 dans Chrome.
+B) Verifiez sur GitHub que index.html et sw.js ont bien ete remplaces.
+C) Fermez les fenetres de l'application, puis rouvrez-la.
+D) Assurez-vous d'avoir du reseau et essayez une nouvelle actualisation.
+E) En dernier recours seulement, envisagez de reinstaller l'application
+   APRES avoir note et sauvegarde vos reglages. Ne supprimez pas les
+   donnees du site sans sauvegarde.
+
+6. RAPPEL
+---------
+Le ZIP sert a la publication sur GitHub. Il ne faut PAS l'installer
+comme une application APK sur Android.
+Aucune intervention dans Cloudflare n'est necessaire pour cette V7.
+
+Documentation de reference :
+https://support.google.com/chrome/answer/9658361
+https://developer.chrome.com/docs/workbox/handling-service-worker-updates/
