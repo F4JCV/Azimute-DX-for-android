@@ -1,0 +1,16 @@
+AZIMUT DX V7.1 - MISE A JOUR GITHUB
+
+1. Decompresser AZIMUT_DX_V7_1_MAJ_GitHub.zip.
+2. Ouvrir https://github.com/F4JCV/Azimute-DX-for-android
+3. Sur la branche main, choisir Add file > Upload files.
+4. Glisser UNIQUEMENT index.html et sw.js du ZIP dans la racine du depot.
+5. Valider Commit changes (remplacement des fichiers existants).
+6. Attendre le deploiement GitHub Pages, puis ouvrir :
+   https://f4jcv.github.io/Azimute-DX-for-android/
+7. Sur PC, actualiser avec Ctrl+F5. Sur Android, fermer puis rouvrir l'application ; si besoin actualiser dans Chrome.
+
+Conserver manifest.webmanifest, les icones et tous les autres fichiers existants.
+Ne pas televerser ce fichier texte ni le ZIP lui-meme sur GitHub.
+Ne pas effacer les donnees du site : les reglages personnels sont stockes dans le navigateur.
+Une notification Android de mise a jour n'est pas garantie.
+Le nouveau sw.js remplace le comportement de cache precedent : tester la mise a jour Android apres publication.
